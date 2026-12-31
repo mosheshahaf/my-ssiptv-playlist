@@ -1,19 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Science & Technology",BBC Inside Science — Anatomy of El Nino 2026
-http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvfkmg.mp3
-#EXTINF:-1 group-title="Science & Technology",The Science Show — Lab Notes: AI is better at spotting a rip than you are
-https://mediacore-live-production.akamaized.net/audio/02/r0/Z/1q.mp3
-#EXTINF:-1 group-title="Science & Technology",NPR Short Wave — AI toys: Why some experts are worried
-https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f50b48ae-a9de-417d-95b2-d2e79238ef16/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=f50b48ae-a9de-417d-95b2-d2e79238ef16&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088107&p=510351&d=565&size=9044702
-#EXTINF:-1 group-title="Science & Technology",NPR Short Wave — The big problem with using AI in science
-https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1175fd24-4562-4cf9-a587-bd7f412b973b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1175fd24-4562-4cf9-a587-bd7f412b973b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6054167&p=510351&d=924&size=14789948
-#EXTINF:-1 group-title="History",BBC Witness History — The Goons
-http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psq7gz.mp3
-#EXTINF:-1 group-title="History",BBC The History Podcast — Shadow War: China and the West: The Escape
-http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0hwpplb.mp3
-#EXTINF:-1 group-title="History & Nature",BBC The Documentary Podcast — The Amazon's dark earths solution
-http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pty7yc.mp3
-#EXTINF:-1 group-title="Philosophy",ABC The Philosopher's Zone — Choosing Babies: Why (not) select for smarter babies?
+#EXTINF:-1,Philosopher's Zone
 https://mediacore-live-production.akamaized.net/audio/02/qp/Z/ch.mp3
-#EXTINF:-1 group-title="Economics",EconTalk — The Future of Meat (with Bruce Friedrich)
-https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/014be1f4-a176-452e-8558-ebbf22599311/group-item/a719ee1f-dbb0-401d-a8e2-28b6943ddd60/128_default_tc.mp3?aid=rss_feed&feed=wgl4xEgL
